@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="442" viewBox="0 0 792 442" role="img" aria-label="agent-mac-bridge round trip: submit a job, the Mac runs it, read the result">
+<style>
+.t{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+.l{opacity:0;animation:show .01s linear forwards}
+@keyframes show{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}}
+</style>
+<rect width="792" height="442" rx="10" fill="#0D1117"/>
+<circle cx="22" cy="22" r="6" fill="#FF5F57"/><circle cx="42" cy="22" r="6" fill="#FEBC2E"/><circle cx="62" cy="22" r="6" fill="#28C840"/>
+<text class="t l" x="22" y="68" fill="#7EE787" style="animation-delay:1.30s"># cloud side: no access to the Mac, only to the private queue repo</text>
+<text class="t l" x="22" y="90" fill="#E6EDF3" style="animation-delay:2.30s">$ mb.py shell &#x27;python3 -c &quot;print(sum(range(10**6)))&quot;&#x27; --cwd ~/code/demo --label hello</text>
+<text class="t l" x="22" y="112" fill="#9DA7B3" style="animation-delay:2.42s">20261201-022238-hello</text>
+<text class="t l" x="22" y="134" fill="#7EE787" style="animation-delay:3.42s"># Mac side: the launchd agent pulls, runs the job, pushes results/20261201-022238-hello/</text>
+<text class="t l" x="22" y="156" fill="#E6EDF3" style="animation-delay:4.42s">$ mb.py wait 20261201-022238-hello</text>
+<text class="t l" x="22" y="178" fill="#9DA7B3" style="animation-delay:4.54s">{</text>
+<text class="t l" x="22" y="200" fill="#9DA7B3" style="animation-delay:4.66s">  &quot;id&quot;: &quot;20261201-022238-hello&quot;,</text>
+<text class="t l" x="22" y="222" fill="#9DA7B3" style="animation-delay:4.78s">  &quot;type&quot;: &quot;shell&quot;,</text>
+<text class="t l" x="22" y="244" fill="#9DA7B3" style="animation-delay:4.90s">  &quot;status&quot;: &quot;done&quot;,</text>
+<text class="t l" x="22" y="266" fill="#9DA7B3" style="animation-delay:5.02s">  &quot;exit_code&quot;: 0,</text>
+<text class="t l" x="22" y="288" fill="#9DA7B3" style="animation-delay:5.14s">  &quot;timed_out&quot;: false</text>
+<text class="t l" x="22" y="310" fill="#9DA7B3" style="animation-delay:5.26s">}</text>
+<text class="t l" x="22" y="332" fill="#9DA7B3" style="animation-delay:5.38s">--- output ---</text>
+<text class="t l" x="22" y="354" fill="#9DA7B3" style="animation-delay:5.50s">499999500000</text>
+<text class="t l" x="22" y="376" fill="#E6EDF3" style="animation-delay:6.50s">$ mb.py list</text>
+<text class="t l" x="22" y="398" fill="#9DA7B3" style="animation-delay:6.62s">20261201-022238-hello  done  0</text>
+</svg>
